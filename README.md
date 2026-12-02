@@ -94,4 +94,3 @@ plet/
 
 MIT — см. [LICENSE](LICENSE).
 
-Co-authored-by: opencode-agent <opencode-agent@users.noreply.github.com>
