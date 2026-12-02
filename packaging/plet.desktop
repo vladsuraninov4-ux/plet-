@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Плеть
+Comment=Шуточный мотиватор для жука-лимитоеда
+Exec=plet
+Icon=plet
+Terminal=false
+Categories=Utility;Game;
+Keywords=плеть;жук;лимиты;скорость;
+StartupNotify=true
+StartupWMClass=org.plet.Whip
+X-AppImage-Name=Плеть

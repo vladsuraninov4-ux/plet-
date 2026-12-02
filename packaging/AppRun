@@ -1,0 +1,6 @@
+#!/bin/sh
+HERE="$(dirname "$(readlink -f "$0")")"
+export PYTHONNOUSERSITE=1
+# GL-рендерер заметно дешевле Vulkan на этой машине.
+export GSK_RENDERER="${GSK_RENDERER:-gl}"
+exec /usr/bin/python3 "$HERE/usr/share/plet/plet.py" "$@"

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.plet.Whip</id>
+  <name>Плеть</name>
+  <summary>Шуточный мотиватор для жука-лимитоеда</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Один удар плетью — плюс к скорости жука. Приложение шуточное: оно не меняет скорость модели, но считает удары и разгоняет жука на экране.</p>
+  </description>
+  <launchable type="desktop-id">plet.desktop</launchable>
+  <releases><release version="1.0" date="2026-12-02"/></releases>
+</component>
